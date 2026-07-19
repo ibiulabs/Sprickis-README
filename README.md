@@ -2,7 +2,7 @@
 
 > **Construa software sprint após sprint.**
 
-Plataforma de gestão de projetos de software para times técnicos. Acesse em [sprickis.vercel.app](https://sprickis.vercel.app) — gratuito, sem cartão de crédito, sem planos pagos.
+Plataforma de gestão de projetos de software para times técnicos. Acesse em [sprickis.ibiulabs.com](https://sprickis.ibiulabs.com) — gratuito, sem cartão de crédito, sem planos pagos.
 
 ---
 
