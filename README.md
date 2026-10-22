@@ -52,7 +52,7 @@ O SQL é escrito diretamente no repositório via Drizzle ORM — migrations vers
 | **Sprints** | Criação, ativação e conclusão de sprints por projeto; alternância no kanban |
 | **Integração GitHub** | Conectar repositório via OAuth, sincronizar PRs e issues, automação de status via webhook, status de CI/CD nos cards |
 | **IA — Geração de backlog** | Gerar tarefas, milestones e fases de roadmap a partir de uma descrição em texto livre |
-| **IA — Contexto do repositório** | Gerar o projeto inteiro usando o contexto real do repositório GitHub conectado (aceita também um prompt adicional) |
+| **IA — Contexto do repositório** | Gerar backlog usando o contexto real do repositório GitHub conectado |
 | **IA — Resumo de PR** | Resumo automático do pull request gerado por IA no detalhe da tarefa |
 | **IA — Previsão de sprints** | Estimativa de velocidade do time e previsão de conclusão de sprints |
 | **Membros e permissões** | 5 papéis (Owner, Admin, Lead, Developer, Viewer) com controle granular por ação |
@@ -61,6 +61,9 @@ O SQL é escrito diretamente no repositório via Drizzle ORM — migrations vers
 | **Múltiplos workspaces** | Pertencer a múltiplos workspaces e alternar entre eles pelo sidebar |
 | **Busca rápida** | Paleta de comandos global (Ctrl+K / Cmd+K) para navegar entre projetos e tarefas |
 | **Dashboard** | Visão consolidada do projeto com progresso, tarefas críticas, sprint atual e milestones próximos |
+| **Importar/Exportar** | Exportar a estrutura completa do projeto como JSON e importar em outro projeto, com modos adicionar ou substituir |
+| **Tarefas órfãs** | Detecção automática de tarefas sem sprint, sem responsável, paradas ou bloqueadas, com alerta no dashboard e badge no sidebar |
+| **Notificações** | Sino de atividade recente do workspace no topo da interface |
 
 ---
 
@@ -95,9 +98,9 @@ O SQL é escrito diretamente no repositório via Drizzle ORM — migrations vers
 
 | Métrica | Valor |
 |---|---|
-| Linhas de TypeScript/TSX | **23.938** |
-| Linhas de documentação Markdown | **2.357** |
-| Arquivos TypeScript/TSX | **214** |
+| Linhas de TypeScript/TSX | **30.470** |
+| Linhas de documentação Markdown | **4.827** |
+| Arquivos TypeScript/TSX | **233** |
 
 ---
 
@@ -115,12 +118,15 @@ O SQL é escrito diretamente no repositório via Drizzle ORM — migrations vers
 | [ia.md](ia.md) | Geração de backlog, resumo de PR, previsão de sprints |
 | [membros-permissoes.md](membros-permissoes.md) | Papéis, matriz de permissões, convites |
 | [configuracoes.md](configuracoes.md) | Configurações de workspace, projeto e colunas do kanban |
+| [importar-exportar.md](importar-exportar.md) | Exportar e importar a estrutura de um projeto via JSON |
 
 ---
 
 <a id="acesso"></a>
 ## Acesso
 
-A plataforma está disponível em **[sprickis.vercel.app](https://sprickis.vercel.app)**.
+A plataforma está disponível em **[sprickis.ibiulabs.com](https://sprickis.ibiulabs.com)**.
 
 O uso é gratuito e sem restrições. Não é necessário cartão de crédito. Basta criar uma conta com e-mail e senha ou entrar com GitHub.
+
+Na primeira visita, um aviso de cookies permite aceitar somente os funcionais (necessários para login e funcionamento) ou aceitar também os de métricas (Google Analytics, anônimos e agregados). Você pode revogar o consentimento de métricas a qualquer momento pela [Política de Privacidade](https://sprickis.ibiulabs.com/privacy).

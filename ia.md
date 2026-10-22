@@ -48,7 +48,7 @@ As abas de Milestones e Fases exibem as sugestões para referência. A importaç
 
 ### Limite de tamanho
 
-A descrição aceita no máximo **4.000 caracteres**. Descrições maiores retornam erro antes de enviar para a IA.
+A descrição aceita no máximo **15.000 caracteres**. Descrições maiores retornam erro antes de enviar para a IA.
 
 ---
 
@@ -65,7 +65,7 @@ Quando o projeto tem integração com GitHub ativa, há uma segunda opção de g
 
 A IA consulta a estrutura do repositório (arquivos, dependências, README, código) para gerar sugestões de projeto completo contextualmente relevantes ao que já existe no projeto.
 
-O resultado é apresentado nas mesmas três abas (Kanban, Milestones, Fases) e importado da mesma forma.
+O resultado é apresentado nas mesmas três abas (Tarefas, Milestones, Fases) e importado da mesma forma.
 
 ---
 

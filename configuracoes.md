@@ -98,9 +98,9 @@ Somente **Owner** e **Admin** podem deletar projetos.
 <a id="configuracoes-de-conta"></a>
 ## Configurações de conta
 
-Acesse pelo sidebar clicando no seu avatar ou nome, e selecionando **Conta**.
+Acesse clicando no ícone de engrenagem no canto superior direito da interface.
 
 Na página de conta você pode alterar:
 - **Nome** exibido na plataforma
-- **Foto de perfil** (URL de imagem)
-- **Senha** (somente para contas criadas com e-mail e senha — contas GitHub usam o provedor externo)
+- **Username do GitHub** — usado para sincronizar issues do GitHub atribuídas a você como tarefas
+- **Senha** (somente para contas criadas com e-mail e senha; contas GitHub não têm esse campo)

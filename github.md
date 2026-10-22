@@ -99,6 +99,20 @@ Onde `TASK` é o identificador interno da tarefa no Sprickis (visível na URL do
 
 ---
 
+<a id="saude-do-webhook"></a>
+## Saúde do webhook
+
+O Sprickis verifica automaticamente se o webhook ainda existe no GitHub sempre que a página de Integrações é carregada. Se o webhook tiver sido removido (manualmente, por expiração de token ou por reconexão do repositório), o status da integração passa para **Webhook ausente**.
+
+### Aviso visual
+
+Quando o status é "Webhook ausente":
+
+- Um banner amarelo aparece na **página de Integrações** com a mensagem "Webhook não encontrado".
+- Um aviso amarelo aparece no **dashboard do projeto** ("Webhook do GitHub ausente — a automação de status está inativa") com link direto para a página de Integrações.
+
+---
+
 <a id="ci-cd"></a>
 ## Status de CI/CD
 

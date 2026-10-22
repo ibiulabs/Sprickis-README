@@ -114,6 +114,28 @@ Para todos os campos e funcionalidades disponíveis no detalhe da tarefa, consul
 
 ---
 
+<a id="tarefas-orfas"></a>
+## Tarefas órfãs
+
+O Sprickis detecta automaticamente tarefas que precisam de atenção e as sinaliza em dois lugares:
+
+**Badge no sidebar**: cada projeto no sidebar exibe um número em vermelho quando há tarefas órfãs. O contador some quando todas as tarefas estão classificadas.
+
+**Dashboard do projeto**: a seção "Atenção necessária" lista as tarefas agrupadas por categoria:
+
+| Categoria | Critério |
+|---|---|
+| **Sem sprint** | Tarefa em andamento (não concluída) sem sprint vinculado |
+| **Sem responsável** | Tarefa em andamento sem responsável atribuído |
+| **Paradas +7 dias** | Tarefa que não foi atualizada há mais de 7 dias |
+| **Bloqueadas +3 dias** | Tarefa bloqueada por dependência há mais de 3 dias |
+
+Cada categoria exibe até 3 tarefas, com link direto para o drawer de cada uma. O dashboard mostra no máximo 5 por categoria.
+
+Os filtros **Sem sprint**, **Sem responsável** e **Estagnadas** na barra de filtros do kanban também permitem isolar essas tarefas no board.
+
+---
+
 <a id="configuracoes-de-coluna"></a>
 ## Configurar colunas
 
