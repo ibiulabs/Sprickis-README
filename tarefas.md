@@ -58,6 +58,8 @@ Vínculo da tarefa com um sprint do projeto. A lista exibe os sprints disponíve
 
 Campo numérico com unidade configurável. As unidades disponíveis são: **horas** e **pontos**. Exemplo: `8 horas`, `5 pontos`.
 
+Uma tarefa também pode ter **horas extras** e **pontos extras** — valores visíveis a todos os papéis, mas editáveis só por Lead, Admin ou Owner. Esses campos alimentam a tela de Horas e Pontos do projeto (ver [horas-pontos.md](horas-pontos.md)).
+
 <a id="etiquetas"></a>
 ### Etiquetas
 

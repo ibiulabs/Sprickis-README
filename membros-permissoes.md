@@ -37,7 +37,12 @@ O controle de acesso no Sprickis é baseado em papéis (roles) atribuídos por w
 | Comentar em tarefa | ✅ | ✅ | ✅ | ✅ | ❌ |
 | Acessar funcionalidades de IA | ✅ | ✅ | ✅ | ✅ | ❌ |
 | Conectar/desconectar GitHub | ✅ | ✅ | ❌ | ❌ | ❌ |
-| Visualizar tudo | ✅ | ✅ | ✅ | ✅ | ✅ |
+| Definir horas/pontos extras numa tarefa | ✅ | ✅ | ✅ | ❌ | ❌ |
+| Gerenciar orçamento (categorias, lançamentos, taxas de câmbio) | ✅ | ✅ | ❌ | ❌ | ❌ |
+| Gerar e emitir relatórios (horas e orçamento) | ✅ | ✅ | ✅ | ❌ | ❌* |
+| Visualizar tudo | ✅ | ✅ | ✅ | ✅ | ✅* |
+
+\* **Exceção do Orçamento**: a seção de Orçamento (moedas, taxas, categorias, lançamentos e seu relatório) segue uma regra própria, diferente do resto da plataforma — **owner, admin, lead e viewer veem; developer nunca vê**, em nenhuma tela, menu ou resultado de busca. É a única área onde um papel "menor" (`viewer`) vê mais que um papel "maior" (`developer`). Dentro do Orçamento, `viewer` só lê: não edita nada e não gera nem baixa o relatório — só owner/admin/lead geram e emitem o PDF.
 
 ---
 
@@ -107,7 +112,7 @@ Ao remover um membro, ele perde imediatamente o acesso ao workspace e a todos os
 <a id="multiplos-workspaces"></a>
 ## Pertencer a múltiplos workspaces
 
-Um usuário pode pertencer a quantos workspaces quiser, com papéis diferentes em cada um. O workspace ativo é exibido no topo do sidebar.
+Um usuário pode pertencer a vários workspaces, com papéis diferentes em cada um, dentro de dois limites: até **5 workspaces criados** por pessoa (como Owner) e até **30 participações no total** (somando os workspaces criados e os que a pessoa foi convidada a entrar). O workspace ativo é exibido no topo do sidebar.
 
 Para alternar entre workspaces, clique no nome do workspace no sidebar e selecione outro da lista, ou use a opção **Mudar workspace**.
 

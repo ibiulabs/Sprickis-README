@@ -7,7 +7,7 @@ Tudo que você precisa para sair do zero e ter o seu primeiro projeto funcionand
 <a id="criar-conta"></a>
 ## Criar conta
 
-Acesse [sprickis.vercel.app](https://sprickis.vercel.app) e clique em **Criar conta** na landing page.
+Acesse [sprickis.ibiulabs.com](https://sprickis.ibiulabs.com) e clique em **Criar conta** na landing page.
 
 Você tem duas formas de se registrar:
 
@@ -51,6 +51,8 @@ Para criar um workspace:
 
 Você será o **Owner** deste workspace e terá controle total sobre ele.
 
+Cada pessoa pode criar até **5 workspaces** e participar de até **30 workspaces no total** (somando os que criou e os que foi convidada a entrar). Esses limites valem para o uso normal de uma pessoa ou de um time pequeno a médio.
+
 ---
 
 <a id="criar-projeto"></a>
@@ -61,7 +63,7 @@ Dentro do workspace, clique em **Novo projeto** no sidebar ou na página de proj
 Ao criar um projeto, você define:
 - **Nome** do projeto
 - **Descrição** (opcional)
-- **Slug** — identificador usado na URL (ex: `sprickis.vercel.app/projeto/meu-projeto`)
+- **Slug** — identificador usado na URL (ex: `sprickis.ibiulabs.com/projeto/meu-projeto`)
 - **Repositório GitHub** — opcional, pode ser conectado depois na página de Integrações
 
 O projeto criado já vem com colunas de kanban padrão: **Backlog**, **A fazer**, **Em progresso**, **Em revisão** e **Concluído**. Você pode criar, renomear, reordenar e excluir colunas nas configurações do projeto.
@@ -126,6 +128,15 @@ Workspace
 - **Tarefa**: unidade mínima de trabalho, sempre vinculada a uma coluna e opcionalmente a um sprint
 - **Fase (Roadmap)**: período estratégico no tempo, pode conter tarefas e ter dependências
 - **Milestone**: marco formal de entrega, com entregáveis e responsáveis
+
+---
+
+<a id="busca-global"></a>
+## Busca global
+
+A qualquer momento, pressione **Ctrl+K** (ou **Cmd+K** no Mac) ou clique no botão de busca na barra superior para abrir a paleta de comandos.
+
+A busca encontra, ao mesmo tempo: workspaces, projetos, seções de um projeto (Kanban, Roadmap, Milestones, Horas, Orçamento etc.), tarefas, milestones, sprints e fases de roadmap — tudo filtrado pelo que você realmente pode acessar. Uma seção com restrição de papel (como Orçamento, que `developer` não vê) nunca aparece como resultado para quem não tem acesso a ela.
 
 ---
 

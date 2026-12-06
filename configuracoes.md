@@ -17,7 +17,7 @@ Somente **Owner** e **Admin** podem acessar as configurações do workspace.
 | Campo | O que faz |
 |---|---|
 | **Nome** | Nome exibido no sidebar e na interface. Pode ser alterado a qualquer momento. |
-| **Slug** | Identificador usado na URL (`sprickis.vercel.app/workspace/[slug]`). Alterar o slug rediirecionará para a nova URL. |
+| **Slug** | Identificador usado na URL (`sprickis.ibiulabs.com/workspace/[slug]`). Alterar o slug redireciona para a nova URL. |
 | **Logo** | URL de imagem exibida no topo do sidebar como avatar do workspace. |
 
 Clique em **Salvar** para persistir as alterações.
@@ -102,5 +102,6 @@ Acesse clicando no ícone de engrenagem no canto superior direito da interface.
 
 Na página de conta você pode alterar:
 - **Nome** exibido na plataforma
+- **Foto de perfil** — informada por URL de imagem (precisa começar com `https://`); a imagem é carregada diretamente pelo navegador de quem a visualiza, nunca pelo servidor do Sprickis
 - **Username do GitHub** — usado para sincronizar issues do GitHub atribuídas a você como tarefas
 - **Senha** (somente para contas criadas com e-mail e senha; contas GitHub não têm esse campo)

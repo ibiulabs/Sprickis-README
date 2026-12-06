@@ -56,11 +56,14 @@ O SQL é escrito diretamente no repositório via Drizzle ORM — migrations vers
 | **IA — Resumo de PR** | Resumo automático do pull request gerado por IA no detalhe da tarefa |
 | **IA — Previsão de sprints** | Estimativa de velocidade do time e previsão de conclusão de sprints |
 | **Membros e permissões** | 5 papéis (Owner, Admin, Lead, Developer, Viewer) com controle granular por ação |
-| **Convites por e-mail** | Convidar membros por e-mail com link de aceite com expiração |
+| **Convites por e-mail** | Convidar membros por e-mail, inclusive quem ainda não tem conta, com link de aceite com expiração |
 | **Histórico de atividade** | Log completo de todas as ações realizadas no projeto |
-| **Múltiplos workspaces** | Pertencer a múltiplos workspaces e alternar entre eles pelo sidebar |
-| **Busca rápida** | Paleta de comandos global (Ctrl+K / Cmd+K) para navegar entre projetos e tarefas |
+| **Múltiplos workspaces** | Pertencer a até 30 workspaces (criando até 5) e alternar entre eles pelo sidebar |
+| **Busca rápida** | Paleta de comandos global (Ctrl+K / Cmd+K) para navegar entre workspaces, projetos, seções, tarefas, milestones, sprints e fases |
 | **Dashboard** | Visão consolidada do projeto com progresso, tarefas críticas, sprint atual e milestones próximos |
+| **Horas e pontos** | Crédito por tarefa concluída, horas/pontos extras, relatórios por período com modos de exibição e conversão, conversão global com prévia/histórico/reversão |
+| **Orçamento** | Planejado vs. gasto por moeda, categorias e lançamentos, taxas de câmbio manuais, relatório dedicado — visível a todos os papéis exceto Developer |
+| **Relatórios em PDF** | Relatórios imutáveis e idempotentes de horas e orçamento, montados no navegador, com histórico por projeto |
 | **Importar/Exportar** | Exportar a estrutura completa do projeto como JSON e importar em outro projeto, com modos adicionar ou substituir |
 | **Tarefas órfãs** | Detecção automática de tarefas sem sprint, sem responsável, paradas ou bloqueadas, com alerta no dashboard e badge no sidebar |
 | **Notificações** | Sino de atividade recente do workspace no topo da interface |
@@ -87,6 +90,8 @@ O SQL é escrito diretamente no repositório via Drizzle ORM — migrations vers
 | **Zod** | 3.25.36 | Validação de schemas em formulários e APIs |
 | **TanStack Query** | 5.76.1 | Cache e sincronização de dados do servidor |
 | **Google Gemini** | 0.24.1 (@google/generative-ai) | Modelo de IA para geração de backlog e resumos |
+| **pdfmake** | 0.3.15 | Geração de relatórios em PDF direto no navegador |
+| **decimal.js** | 10.6.0 | Aritmética decimal precisa em horas, pontos e valores monetários |
 | **date-fns** | 4.1.0 | Manipulação de datas |
 | **React Hook Form** | 7.56.3 | Gerenciamento de formulários |
 | **bcryptjs** | 3.0.2 | Hash de senhas |
@@ -98,9 +103,9 @@ O SQL é escrito diretamente no repositório via Drizzle ORM — migrations vers
 
 | Métrica | Valor |
 |---|---|
-| Linhas de TypeScript/TSX | **30.470** |
-| Linhas de documentação Markdown | **4.827** |
-| Arquivos TypeScript/TSX | **233** |
+| Linhas de TypeScript/TSX | **52.608** |
+| Linhas de documentação Markdown | **7.192** |
+| Arquivos TypeScript/TSX | **405** |
 
 ---
 
@@ -119,6 +124,10 @@ O SQL é escrito diretamente no repositório via Drizzle ORM — migrations vers
 | [membros-permissoes.md](membros-permissoes.md) | Papéis, matriz de permissões, convites |
 | [configuracoes.md](configuracoes.md) | Configurações de workspace, projeto e colunas do kanban |
 | [importar-exportar.md](importar-exportar.md) | Exportar e importar a estrutura de um projeto via JSON |
+| [horas-pontos.md](horas-pontos.md) | Horas e pontos por tarefa, relatórios e conversão global |
+| [orcamento.md](orcamento.md) | Moedas, taxas, categorias, lançamentos e relatório de orçamento |
+| [relatorios.md](relatorios.md) | Como os relatórios em PDF funcionam, histórico e permissões |
+| [seguranca-privacidade.md](seguranca-privacidade.md) | Contas, controle de acesso por papel e proteção de dados |
 
 ---
 
