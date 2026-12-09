@@ -66,7 +66,9 @@ O SQL é escrito diretamente no repositório via Drizzle ORM — migrations vers
 | **Relatórios em PDF** | Relatórios imutáveis e idempotentes de horas e orçamento, montados no navegador, com histórico por projeto |
 | **Importar/Exportar** | Exportar a estrutura completa do projeto como JSON e importar em outro projeto, com modos adicionar ou substituir |
 | **Tarefas órfãs** | Detecção automática de tarefas sem sprint, sem responsável, paradas ou bloqueadas, com alerta no dashboard e badge no sidebar |
-| **Notificações** | Sino de atividade recente do workspace no topo da interface |
+| **Reuniões** | Agenda por projeto, convite por e-mail com arquivo de calendário anexado, notas de pré/pós-reunião e relatório em PDF |
+| **Notificações** | Sino no topo da interface, com avisos de reuniões em tempo real |
+| **Variáveis de ambiente** | Cofre cifrado por projeto, com acesso temporário liberado por código enviado por e-mail, histórico e registro de acessos |
 
 ---
 
@@ -103,9 +105,9 @@ O SQL é escrito diretamente no repositório via Drizzle ORM — migrations vers
 
 | Métrica | Valor |
 |---|---|
-| Linhas de TypeScript/TSX | **52.608** |
-| Linhas de documentação Markdown | **7.192** |
-| Arquivos TypeScript/TSX | **405** |
+| Linhas de TypeScript/TSX | **67.305** |
+| Linhas de documentação Markdown | **8.980** |
+| Arquivos TypeScript/TSX | **530** |
 
 ---
 
@@ -127,6 +129,8 @@ O SQL é escrito diretamente no repositório via Drizzle ORM — migrations vers
 | [horas-pontos.md](horas-pontos.md) | Horas e pontos por tarefa, relatórios e conversão global |
 | [orcamento.md](orcamento.md) | Moedas, taxas, categorias, lançamentos e relatório de orçamento |
 | [relatorios.md](relatorios.md) | Como os relatórios em PDF funcionam, histórico e permissões |
+| [reunioes.md](reunioes.md) | Agenda de reuniões, convites por e-mail, sino de notificações |
+| [variaveis-de-ambiente.md](variaveis-de-ambiente.md) | Cofre cifrado de variáveis de ambiente por projeto |
 | [seguranca-privacidade.md](seguranca-privacidade.md) | Contas, controle de acesso por papel e proteção de dados |
 
 ---

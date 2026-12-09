@@ -36,7 +36,7 @@ A maior parte dos dados de um projeto (tarefas, roadmap, milestones, horas de ca
 <a id="criptografia"></a>
 ## Proteção de dados sensíveis
 
-Tokens de acesso usados pela integração com repositórios GitHub (diferente do login) são guardados cifrados, não em texto puro. O Sprickis está preparando uma camada de criptografia mais ampla para suportar futuras funcionalidades que envolvam outros tipos de segredo por projeto.
+Tokens de acesso usados pela integração com repositórios GitHub (diferente do login) são guardados cifrados, não em texto puro. O mesmo vale para as **variáveis de ambiente** de cada projeto (ver [variaveis-de-ambiente.md](variaveis-de-ambiente.md)): os valores ficam sempre cifrados em repouso, e consultá-los exige um código de acesso enviado por e-mail, válido por uma janela de tempo curta e fixa, nunca renovada automaticamente.
 
 ---
 
